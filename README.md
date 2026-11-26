@@ -1,10 +1,10 @@
-# Questionable
+# WigglyQuest
 
 **A tiny quest helper plugin for Final Fantasy XIV.**
 
 *Automate your questing experience with intelligent pathfinding and seamless quest completion*
 
-[![GitHub Release](https://img.shields.io/github/v/release/WigglyCorp/Questionable?style=for-the-badge&logo=github&color=brightgreen)](https://github.com/WigglyCorp/Questionable/releases)
+[![GitHub Release](https://img.shields.io/github/v/release/WigglyCorp/WigglyQuest?style=for-the-badge&logo=github&color=brightgreen)](https://github.com/WigglyCorp/WigglyQuest/releases)
 [![Discord](https://img.shields.io/badge/Discord-Join%20Server-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/pngyvpYVt2)
 
 ---
@@ -31,11 +31,11 @@ Add the following URL to your Dalamud plugin repositories:
 2. Go to Settings → Experimental
 3. Add the repository URL above
 4. Go to Plugin Installer
-5. Search for "Questionable" and install
+5. Search for "WigglyQuest" and install
 
 ## Required Dependencies
 
-Questionable requires the following plugins to function properly:
+WigglyQuest requires the following plugins to function properly:
 
 ### Core Dependencies
 - **[vnavmesh](https://github.com/awgil/ffxiv_navmesh/)** - Handles navigation within zones
@@ -71,7 +71,7 @@ For the best multi-character automation experience, we recommend using our partn
 ## Usage
 
 ### Basic Commands
-- `/questionable` or `/qst` - Open the main plugin window
+- `/qst` or `/wqst` - Open the main plugin window
 - `/qst start` - Starts doing quests
 - `/qst stop` - Stops doing quests
 - `/qst reload` - Reload all quest data
@@ -80,7 +80,7 @@ For the best multi-character automation experience, we recommend using our partn
 
 ### Getting Started
 1. Accept a quest manually or let the plugin handle MSQ progression
-2. Open the Questionable window (`/qst`)
+2. Open the WigglyQuest window (`/qst`)
 3. Click the **Play** button to start automation
 4. The plugin will handle navigation, dialogue, and quest completion
 
@@ -99,7 +99,7 @@ For the best multi-character automation experience, we recommend using our partn
 
 ## Configuration
 
-Access configuration through the main plugin window or `/questionable config`:
+Access configuration through the main plugin window or `/qst config`:
 
 - **Combat Module**: Choose your preferred combat automation plugin
 - **Stop Conditions**: Set level or quest-based stopping points  
@@ -109,7 +109,7 @@ Access configuration through the main plugin window or `/questionable config`:
 ## Support & Community
 
 - **Discord**: Join our community for support, updates, and discussions: [https://discord.gg/pngyvpYVt2](https://discord.gg/pngyvpYVt2)
-- **Bug Reports**: Use [GitHub Issues](https://github.com/WigglyCorp/Questionable/issues) for bug reports
+- **Bug Reports**: Use [GitHub Issues](https://github.com/WigglyCorp/WigglyQuest/issues) for bug reports
 - **Feature Requests**: Submit suggestions via GitHub Issues
 
 ## Quest Coverage
