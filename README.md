@@ -55,7 +55,7 @@ WigglyQuest requires the following plugins to function properly:
 
 For the best multi-character automation experience, we recommend using our partnered **[Questionable Companion](https://github.com/MacaronDream/QSTCompanion)** plugin.
 
-**Questionable Companion** provides automated character rotation and quest sequence execution for Questionable. It automates multi-character MSQ progression by intelligently switching between characters based on quest completion and level requirements.
+**Questionable Companion** provides automated character rotation and quest sequence execution for WigglyQuest. It automates multi-character MSQ progression by intelligently switching between characters based on quest completion and level requirements.
 
 ### Features:
 - Automatic character switching and quest tracking
@@ -66,7 +66,7 @@ For the best multi-character automation experience, we recommend using our partn
 - Data Center travel automation
 - Stop point configuration for controlled progression
 
-**Required Plugins**: Questionable, AutoRetainer
+**Required Plugins**: WigglyQuest, AutoRetainer
 
 ## Usage
 
